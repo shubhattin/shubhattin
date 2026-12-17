@@ -20,7 +20,6 @@ Most days that means TypeScript and Svelte. When something needs to be fast, it 
 | **[Akshara](https://github.com/shubhattin/akshara-shikshaka)** · [try](https://akshara.thesanskritchannel.org)                 | Learn to write Indian scripts stroke by stroke, with audio for every letter.                                                                  |
 | **[Svara Darshini](https://github.com/shubhattin/svara_darshini)** · [try](https://svara.thesanskritchannel.org)               | Sing into your mic and see your pitch as Western notes and Indian svaras at the same time.                                                    |
 | **[The Sanskrit Channel](https://github.com/shubhattin/thesanskritchannel_projects)** · [site](https://thesanskritchannel.org) | The platform behind thesanskritchannel.org: translating, managing and publishing Sanskrit texts with collaborators.                           |
-| **[Panchanga Calendar](https://github.com/shubhattin/panchanga_calendar)**                                                     | The Hindu panchanga as a calendar feed you can subscribe to in Google or iCloud Calendar.                                                     |
 
 ### Libraries and dev tools
 
