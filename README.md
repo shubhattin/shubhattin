@@ -32,11 +32,11 @@ Most days that means TypeScript and Svelte. When something needs to be fast, it 
 
 ### Other things I've built
 
-| Project                                                                                | What it does                                                                                         |
-| -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| **[Krita](https://github.com/shubhattin/krita_ai_agent)**                              | A multi-agent AI workspace for web research, CSV/Excel analysis, read-only SQL and Mermaid diagrams. |
-| **[Drive](https://github.com/shubhattin/drive)** · [site](https://drive.shubhattin.in) | A full-stack file storage app on S3, with folders, file operations and uploads up to 500 MB.         |
-| **[Rent Record Analyser](https://github.com/shubhattin/rent_record_analyser)**         | A small rent and electricity ledger written entirely in Rust, with zero JavaScript in the repo.      |
+| Project                                                                                          | What it does                                                                                                                |
+| ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| **[Krita](https://github.com/shubhattin/krita_ai_agent)**                                        | A multi-agent AI workspace for web research, CSV/Excel analysis, read-only SQL and Mermaid diagrams.                        |
+| **[Koshadrive](https://github.com/shubhattin/koshadrive)** · [site](https://drive.shubhattin.in) | An open-source document drive in Rust and Svelte with OCR, search by meaning and cited answers that link to the exact page. |
+| **[Rent Record Analyser](https://github.com/shubhattin/rent_record_analyser)**                   | A small rent and electricity ledger written entirely in Rust, with zero JavaScript in the repo.                             |
 
 ---
 
