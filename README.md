@@ -2,7 +2,7 @@
 
 <h1>Hey, I'm Shubham 👋</h1>
 
-<p><em>Full-stack developer. Rust when it needs to be fast.</em></p>
+<p><em>Full-stack engineer · TypeScript, Python &amp; Rust · Into systems programming and AI/ML.</em></p>
 
 <p>
   <a href="https://www.linkedin.com/in/shubhattin"><img src="https://skillicons.dev/icons?i=linkedin" width="16" height="16" align="absmiddle" alt="" /> LinkedIn</a> &nbsp;·&nbsp;
@@ -12,9 +12,9 @@
 
 </div>
 
-I write code, break it, and rewrite it until it's fast. Mostly for the web, sometimes for the terminal, occasionally just because I was curious.
+I build things for the web, the terminal, and occasionally just out of curiosity.
 
-Most days that means TypeScript and Svelte. When something needs to be fast, it gets rewritten in Rust — and lately that's been happening a lot. A good part of what I build is for Indian languages and scripts.
+Most of my work is full-stack web engineering with **TypeScript** and **Python**, alongside a strong interest in **systems programming** and **AI/ML** — and when something needs to be fast or self-contained, it gets written in **Rust**. A good part of what I build is for Indian languages and scripts.
 
 ### Featured
 
@@ -93,9 +93,9 @@ Most days that means TypeScript and Svelte. When something needs to be fast, it 
 <p><sub>Tools I reach for most</sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,svelte,react,rust,wasm,go,python,postgres,redis,docker,cloudflare,linux&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,svelte,react,rust,wasm,go,python,postgres,redis,docker,cloudflare,linux&theme=light" />
-  <img src="https://skillicons.dev/icons?i=ts,svelte,react,rust,wasm,go,python,postgres,redis,docker,cloudflare,linux&theme=dark" height="36" alt="TypeScript, Svelte, React, Rust, WebAssembly, Go, Python, Postgres, Redis, Docker, Cloudflare, Linux" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpython%2Csvelte%2Creact%2Crust%2Cwasm%2Cgo%2Cpostgres%2Credis%2Cdocker%2Ccloudflare%2Clinux&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpython%2Csvelte%2Creact%2Crust%2Cwasm%2Cgo%2Cpostgres%2Credis%2Cdocker%2Ccloudflare%2Clinux&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts%2Cpython%2Csvelte%2Creact%2Crust%2Cwasm%2Cgo%2Cpostgres%2Credis%2Cdocker%2Ccloudflare%2Clinux&theme=dark" height="36" alt="TypeScript, Python, Svelte, React, Rust, WebAssembly, Go, Postgres, Redis, Docker, Cloudflare, Linux" />
 </picture>
 
 </div>
